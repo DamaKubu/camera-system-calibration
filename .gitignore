@@ -29,3 +29,7 @@ ray_voxel_dataset/
 # *.avi
 # *.png
 # *.jpg
+
+# Don't commit large local captures
+stereo_calibration/data/realData/
+
