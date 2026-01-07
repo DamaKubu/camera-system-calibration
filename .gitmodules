@@ -1,0 +1,3 @@
+[submodule "stereo_calibration"]
+	path = stereo_calibration
+	url = https://github.com/TerboucheHacene/stereo_calibration.git

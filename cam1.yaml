@@ -1,0 +1,28 @@
+%YAML:1.0
+# Camera1 calibration (external webcam) - fisheye model
+# Source: your "second camera" calibration
+model: fisheye
+image_size: !!opencv-matrix
+  rows: 1
+  cols: 2
+  dt: i
+  data: [480, 640]
+K: !!opencv-matrix
+  rows: 3
+  cols: 3
+  dt: d
+  data: [430.17151878, 0.0, 220.69221584,
+         0.0, 431.86137628, 333.59101101,
+         0.0, 0.0, 1.0]
+D: !!opencv-matrix
+  rows: 4
+  cols: 1
+  dt: d
+  data: [-0.0557067, -0.07416441, 0.09832235, -0.05159718]
+K_new: !!opencv-matrix
+  rows: 3
+  cols: 3
+  dt: d
+  data: [374.35126405, 0.0, 239.5,
+         0.0, 375.82184093, 319.5,
+         0.0, 0.0, 1.0]

@@ -1,0 +1,27 @@
+%YAML:1.0
+# Camera2 calibration (built-in laptop camera) - pinhole model
+# Source: "kompo webcamera" intrinsics provided by you.
+model: pinhole
+
+# image_size is optional. If you know the exact resolution you calibrated at,
+# set it here. Leaving as a reasonable default doesn't break pose estimation.
+image_size: !!opencv-matrix
+  rows: 1
+  cols: 2
+  dt: i
+  data: [640, 480]
+
+K: !!opencv-matrix
+  rows: 3
+  cols: 3
+  dt: d
+  data: [602.14152308, 0.0, 330.23733059,
+         0.0, 597.96158206, 244.92125286,
+         0.0, 0.0, 1.0]
+
+# k1,k2,p1,p2,k3
+D: !!opencv-matrix
+  rows: 1
+  cols: 5
+  dt: d
+  data: [-0.21801633, 0.70769609, 0.00470876, -0.0023451, -0.82361648]

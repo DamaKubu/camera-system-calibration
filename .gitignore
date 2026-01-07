@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large / generated outputs for this project
+calibration_output/
+ray_voxel_dataset/
+
+# If you want to keep JSON/NPZ outputs, comment out the folder ignore above
+# and use more specific ignores below.
+# calibration_output/motion_trace/
+# calibration_output/motion_triangulation/
+# calibration_output/motion_voxel_raycast/
+
+# Videos / images (optional; uncomment if you don't want to push recordings)
+# *.mp4
+# *.avi
+# *.png
+# *.jpg
